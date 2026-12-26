@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datasets (download locally — do not commit raw images/annotations)
+data/raw/
+data/processed/
+data/*.jpg
+data/*.jpeg
+data/*.png
+data/*.zip
+data/*.tar
+data/*.tar.gz
+
+# Model weights, checkpoints, and training runs
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+runs/
+wandb/
+
+# AMD Vivado / Vitis HLS build outputs
+.Xil/
+*.jou
+*.log
+*.str
+*.bit
+*.bin
+*.xsa
+*.hwdef
+*.ltx
+solution*/
+*.prj/
+_ide/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

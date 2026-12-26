@@ -1,0 +1,39 @@
+project:
+  name: "fpga-lowlight-nightvision-yolo"
+  input_resolution: [256, 256]
+  activation: "ReLU"  # Replaces SiLU for FPGA hardware efficiency
+  target_platform: "Zynq-7000 SoC (XC7Z020 class, ~53k LUT, 220 DSP)"
+
+classes:
+  0: "vehicle"
+  1: "pedestrian"
+
+datasets:
+  exdark:
+    split:
+      train: 0.80
+      test: 0.20
+    class_mapping:
+      Car: "vehicle"
+      Bus: "vehicle"
+      Motorbike: "vehicle"
+      Bicycle: "vehicle"
+      People: "pedestrian"
+
+  bdd100k_night_val:
+    role: "evaluation"
+    filter:
+      timeofday: "night"
+    class_mapping:
+      car: "vehicle"
+      bus: "vehicle"
+      truck: "vehicle"
+      motorcycle: "vehicle"
+      bicycle: "vehicle"
+      pedestrian: "pedestrian"
+      rider: "pedestrian"
+
+targets:
+  clahe_min_speedup_vs_arm: 3.0
+  int8_max_map50_drop_pp: 3.0
+  min_e2e_fps: 8.0
