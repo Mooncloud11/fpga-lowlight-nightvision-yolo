@@ -1,13 +1,13 @@
 # FPGA-Accelerated Digital Night Vision & Real-Time Object Detection
 
-![Status](https://img.shields.io/badge/Status-Proposal_Under_Evaluation_%C2%B7_Starting_After_Finals-blue?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Proposal_Under_Evaluation-blue?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Zynq--7000_SoC_FPGA-0071C5?style=flat-square)
 ![Stack](https://img.shields.io/badge/Stack-PyTorch_%C2%B7_Vivado_HLS_%C2%B7_INT8-EE4C2C?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 An undergraduate research project combining a pixel-streaming **Vivado HLS CLAHE** (Contrast Limited Adaptive Histogram Equalization) preprocessing core with an **INT8-quantized ReLU-YOLOv5n** object detector in a single hardware-accelerated pipeline on a **Zynq-7000 SoC FPGA**.
 
-> **Note:** Submitted to the **TÜBİTAK 2209-A** undergraduate research program (**currently under evaluation**). Implementation starts after final exams, beginning with the zero-budget software/simulation milestones (`İP1`–`İP2`). All benchmark tables currently mark unmeasured metrics as `TBD`.
+> **Note:** Submitted to the **TÜBİTAK 2209-A** undergraduate research program (**currently under evaluation**). Initial work focuses on the software and simulation milestones (`İP1`–`İP2`). Unmeasured benchmark cells are marked `TBD`.
 
 ---
 
